@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "IOT_MINI_PROJECT",
+			"path": ".."
+		},
+		{
+			"name": "iot_final",
+			"path": "../../iot_final"
+		}
+	],
+	"settings": {}
+}
